@@ -42,8 +42,9 @@ pip install -r requirements.txt
 ```
 
 The Simulation pipeline also needs ROS 1 (Noetic), which provides `rospy` and
-`cv_bridge`. Detection uses the Roboflow inference API. Copy `.env.example` to
-`.env` and set `ROBOFLOW_API_KEY`.
+`cv_bridge`. Detection uses the Roboflow inference API. Export
+`ROBOFLOW_API_KEY` in the shell that starts ROS. See the
+[simulation setup](Simulation/README.md#running) for the launch command.
 
 ## Team
 
